@@ -1,0 +1,12 @@
+// Jede Kennzahl einzeln als Measure anlegen.
+Energie gesamt (kWh) = SUM(Messwerte[Energie_kWh])
+
+Produktionsenergie (kWh) = SUM(Messwerte[Produktion_kWh])
+
+Stillstandsenergie (kWh) = SUM(Messwerte[Stillstand_kWh])
+
+Stückzahl = SUM(Messwerte[Stueckzahl])
+
+Energie pro Stück (kWh) = DIVIDE([Produktionsenergie (kWh)], [Stückzahl])
+
+Anteil Stillstandsenergie = DIVIDE([Stillstandsenergie (kWh)], [Energie gesamt (kWh)])

@@ -1,0 +1,7 @@
+{
+  "name": "Energie im Werk",
+  "dataColors": ["#007F7B", "#E18940", "#567186", "#845A8D"],
+  "background": "#F2F6F6",
+  "foreground": "#183347",
+  "tableAccent": "#007F7B"
+}
